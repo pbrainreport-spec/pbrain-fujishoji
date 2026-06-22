@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社藤商事 様 ご提案 — P-BRAIN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:       #0B1C2E;
+  --navy-2:     #112236;
+  --navy-3:     #172D44;
+  --navy-4:     #1E3A58;
+  --gold:       #C9A84C;
+  --gold-light: #E8C876;
+  --gold-pale:  #F5E9C8;
+  --gold-dim:   #7A6228;
+  --text:       #F0EAD6;
+  --text-2:     #B8A880;
+  --text-3:     #9A8E78;
+  --border:     rgba(201,168,76,0.18);
+  --border-2:   rgba(201,168,76,0.35);
+  --radius:     8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+}
+
+body {
+  font-family: 'Noto Sans JP', -apple-system, sans-serif;
+  background: var(--navy);
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 40px; }
+section { padding: 80px 0; border-bottom: 0.5px solid var(--border); }
+section:last-child { border-bottom: none; }
+
+/* HERO */
+.hero {
+  padding: 84px 0 72px;
+  border-bottom: 0.5px solid var(--border);
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+.hero-eyebrow-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.hero h1 {
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--gold);
+}
+.hero-sub {
+  font-size: 15px;
+  color: var(--text-2);
+  max-width: 540px;
+  line-height: 1.85;
+  margin-bottom: 40px;
+}
+.hero-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.hero-tag { font-size: 13px; color: var(--text-2); }
+.hero-tag strong { color: var(--text-2); font-weight: 500; }
+
+/* SECTION HEADER */
+.sec-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.sec-title {
+  font-size: clamp(20px, 3vw, 26px);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  margin-bottom: 16px;
+  color: var(--text);
+}
+.sec-body {
+  font-size: 17px;
+  color: var(--text-2);
+  max-width: 660px;
+  line-height: 1.9;
+}
+
+/* STATS */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-top: 40px;
+}
+.stat-cell {
+  background: var(--navy-2);
+  padding: 36px 30px;
+}
+.stat-num {
+  font-size: clamp(42px, 6vw, 58px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-num sup { font-size: 22px; font-weight: 500; color: var(--gold); }
+.stat-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.stat-note { font-size: 14px; color: var(--text); line-height: 1.6; opacity: 0.75; }
+
+/* INTEGRATION */
+.int-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 36px;
+}
+.int-card {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  background: var(--navy-2);
+}
+.int-card.highlight {
+  border-color: var(--border-2);
+  background: var(--navy-3);
+}
+.int-icon {
+  width: 32px; height: 32px;
+  background: rgba(201,168,76,0.12);
+  border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.int-name { font-size: 16px; font-weight: 500; color: var(--text); margin-bottom: 6px; }
+.int-name.gold { color: var(--gold-light); }
+.int-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--gold-dim);
+  background: rgba(201,168,76,0.15);
+  border: 0.5px solid rgba(201,168,76,0.3);
+  padding: 2px 8px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+  letter-spacing: 0.05em;
+}
+.int-desc { font-size: 15px; color: var(--text-2); line-height: 1.75; }
+
+/* COVERAGE */
+.share-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 36px;
+}
+.share-card {
+  background: var(--navy-2);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+}
+.share-type {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 16px;
+}
+.share-pct {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.share-pct span { font-size: 24px; font-weight: 400; color: var(--gold); }
+.share-detail { font-size: 15px; color: var(--text-2); line-height: 1.7; }
+
+/* FLOW */
+.flow {
+  display: grid;
+  grid-template-columns: 1fr 28px 1fr 28px 1fr;
+  align-items: center;
+  margin-top: 36px;
+}
+.flow-step {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 16px;
+  background: var(--navy-2);
+  text-align: center;
+}
+.flow-num {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.15);
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 500;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 10px;
+}
+.flow-name { font-size: 16px; font-weight: 500; color: var(--text); margin-bottom: 6px; }
+.flow-desc { font-size: 14px; color: var(--text-2); line-height: 1.7; }
+.flow-arrow { text-align: center; color: var(--gold-dim); font-size: 16px; }
+
+/* VALUE */
+.value-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 36px;
+}
+.value-card {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  background: var(--navy-2);
+}
+.value-card.featured {
+  border-color: var(--border-2);
+  background: var(--navy-3);
+}
+.value-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+.badge-hall {
+  background: rgba(201,168,76,0.1);
+  color: var(--gold);
+  border: 0.5px solid rgba(201,168,76,0.25);
+}
+.badge-maker {
+  background: rgba(201,168,76,0.18);
+  color: var(--gold-light);
+  border: 0.5px solid var(--border-2);
+}
+.value-title { font-size: 18px; font-weight: 500; color: var(--text); margin-bottom: 10px; }
+.value-desc { font-size: 15px; color: var(--text-2); line-height: 1.85; }
+.value-list { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.value-item {
+  font-size: 15px; color: var(--text-2);
+  display: flex; gap: 8px;
+}
+.value-item::before { content: '—'; color: var(--gold); flex-shrink: 0; }
+
+/* FEATURES */
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 36px;
+}
+.feat-card {
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  background: var(--navy-2);
+}
+.feat-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+.badge-only {
+  background: rgba(201,168,76,0.12);
+  color: var(--gold);
+  border: 0.5px solid rgba(201,168,76,0.25);
+}
+.badge-fast {
+  background: rgba(201,168,76,0.2);
+  color: var(--gold-light);
+  border: 0.5px solid var(--border-2);
+}
+.feat-name { font-size: 16px; font-weight: 500; color: var(--text); margin-bottom: 6px; }
+.feat-desc { font-size: 15px; color: var(--text-2); line-height: 1.8; }
+
+/* PRICING */
+.pricing-card {
+  border: 0.5px solid var(--border-2);
+  border-radius: var(--radius-xl);
+  padding: 44px;
+  background: var(--navy-2);
+  margin-top: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.pricing-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.price-row {
+  display: flex;
+  gap: 56px;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 0.5px solid var(--border);
+}
+.price-item-label {
+  font-size: 13px;
+  color: var(--text-3);
+  margin-bottom: 6px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.price-amount {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--gold-light);
+}
+.price-amount small { font-size: 15px; font-weight: 400; color: var(--text-3); }
+.account-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(201,168,76,0.1);
+  border: 0.5px solid var(--border-2);
+  color: var(--gold);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+
+/* CONTACT */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 40px;
+}
+.contact-card {
+  background: var(--navy-2);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+}
+.contact-icon {
+  width: 36px; height: 36px;
+  background: rgba(201,168,76,0.12);
+  border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.contact-name { font-size: 16px; font-weight: 500; color: var(--text); margin-bottom: 8px; }
+.contact-desc { font-size: 15px; color: var(--text-2); line-height: 1.75; }
+
+/* FOOTER */
+.footer {
+  padding: 36px 0;
+  border-top: 0.5px solid var(--border);
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.footer-brand { font-size: 14px; font-weight: 500; color: var(--gold); }
+.footer-note { font-size: 12px; color: var(--text-2); }
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 20px; }
+  .stats-row, .int-grid, .share-grid, .value-grid, .feat-grid, .contact-grid { grid-template-columns: 1fr; }
+  .flow { grid-template-columns: 1fr; }
+  .flow-arrow { transform: rotate(90deg); padding: 4px 0; margin: 0 auto; }
+  .pricing-card { padding: 28px 20px; }
+  .price-row { flex-direction: column; gap: 24px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-eyebrow">
+      <span class="hero-eyebrow-dot"></span>
+      ご提案資料 — 2026年
+    </div>
+    <h1>株式会社藤商事 様<br><em>P-BRAIN</em> ご提案</h1>
+    <p class="hero-sub">クラウド型ホールデータ管理システム P-BRAIN — 全国900店舗・43万台の実績を持つ業界最大規模のデータプラットフォームです。</p>
+    <div class="hero-meta">
+      <span class="hero-tag"><strong>提案元</strong> 株式会社ピープレイン</span>
+      <span class="hero-tag"><strong>宛先</strong> 株式会社藤商事</span>
+    </div>
+  </section>
+
+  <!-- P-BRAIN とは -->
+  <section>
+    <div class="sec-eyebrow">サービス概要</div>
+    <h2 class="sec-title">P-BRAINとは</h2>
+    <p class="sec-body">パチンコホールに特化した<strong>クラウド型の分析システム</strong>です。データをリアルタイムで集計・管理し、経営判断を強力にサポートします。</p>
+    <div class="stats-row">
+      <div class="stat-cell">
+        <div class="stat-num">900<sup>店</sup></div>
+        <div class="stat-label">契約店舗数</div>
+        <div class="stat-note">全国5,734店舗中<br>店舗シェア 15.69%</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">185<sup>社</sup></div>
+        <div class="stat-label">契約法人数</div>
+        <div class="stat-note">全国の法人と<br>幅広く契約</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">43<sup>万台</sup></div>
+        <div class="stat-label">管理台数</div>
+        <div class="stat-note">毎時間取得・集計<br>2026年3月末現在</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 外部連携 -->
+  <section>
+    <div class="sec-eyebrow">外部連携</div>
+    <h2 class="sec-title">他社様サービスとの連携</h2>
+    <p class="sec-body">ホール様向け仕様として、以下の6つの外部サービスと連携しています。</p>
+    <div class="int-grid">
+      <div class="int-card">
+        <div class="int-icon">📄</div>
+        <div class="int-name">入替書類サービス</div>
+        <div class="int-desc">ES4・エコホールetcと連携し、書類業務を効率化します。</div>
+      </div>
+      <div class="int-card">
+        <div class="int-icon">📊</div>
+        <div class="int-name">市場分析サービス</div>
+        <div class="int-desc">Enterprise.mksとの連携で市場動向を深く分析します。</div>
+      </div>
+      <div class="int-card">
+        <div class="int-icon">🌐</div>
+        <div class="int-name">全国データ</div>
+        <div class="int-desc">約43万台のBIGデータを活用した業界全体の把握が可能です。</div>
+      </div>
+      <div class="int-card">
+        <div class="int-icon">💴</div>
+        <div class="int-name">中古価格データ</div>
+        <div class="int-desc">P-SENSORとの連携で中古遊技機の価格情報を取得します。</div>
+      </div>
+      <div class="int-card">
+        <div class="int-icon">🖥️</div>
+        <div class="int-name">各社ホールコン連携</div>
+        <div class="int-desc">各社のホールコンピュータとシームレスに連携します。</div>
+      </div>
+      <div class="int-card highlight">
+        <div class="int-icon">✨</div>
+        <div class="int-badge">2026年内リリース予定</div>
+        <div class="int-name gold">DXツール Claude連携</div>
+        <div class="int-desc">Claude AIとの連携によるDX推進・業務改善を強力にサポートします。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- エリア別契約法人数 -->
+  <section>
+    <div class="sec-eyebrow">エリア別契約状況</div>
+    <h2 class="sec-title">地域別契約法人数</h2>
+    <p class="sec-body">全国185法人・900店舗と幅広く契約。北海道から九州まで全国エリアをカバーしています。</p>
+    <div style="display:grid; grid-template-columns: repeat(4,1fr); gap:12px; margin-top:36px;">
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">北海道・東北</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">21<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">関東・甲信越</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">58<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">中部・東海</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">27<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">近畿</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">33<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">中国・四国</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">19<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-2); border:0.5px solid var(--border); border-radius:var(--radius-lg); padding:18px 16px; text-align:center;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">九州・沖縄</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">27<span style="font-size:14px; color:var(--gold); font-weight:400;">社</span></div>
+      </div>
+      <div style="background:var(--navy-3); border:0.5px solid var(--border-2); border-radius:var(--radius-lg); padding:18px 16px; text-align:center; grid-column: span 2;">
+        <div style="font-size:11px; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px;">全国合計</div>
+        <div style="font-size:32px; font-weight:700; color:var(--gold-light); letter-spacing:-0.02em; line-height:1;">185<span style="font-size:14px; color:var(--gold); font-weight:400;">社 / 900店舗</span></div>
+      </div>
+    </div>
+    <p style="font-size:12px; color:var(--text-3); margin-top:14px;">※各エリアの数値はピープレイン社内集計による概算値です。</p>
+  </section>
+
+  <!-- データカバー率 -->
+  <section>
+    <div class="sec-eyebrow">全国データカバー率</div>
+    <h2 class="sec-title">全国遊技機データカバー率</h2>
+    <p class="sec-body">全国遊技機台数 約297万3,358台（2026年3月末現在 全日遊連発表）のうち、ピープレインは約43万台・全体の<strong>14.46%</strong>をカバーしています。</p>
+    <div class="share-grid">
+      <div class="share-card">
+        <div class="share-type">ぱちんこ遊技機</div>
+        <div class="share-pct">15.22<span>%</span></div>
+        <div class="share-detail">全国設置台数：170万8,742台<br>ピープレイン管理：約26万台</div>
+      </div>
+      <div class="share-card">
+        <div class="share-type">回胴式遊技機</div>
+        <div class="share-pct">13.44<span>%</span></div>
+        <div class="share-detail">全国設置台数：126万4,616台<br>ピープレイン管理：約17万台</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- データフロー -->
+  <section>
+    <div class="sec-eyebrow">データフロー</div>
+    <h2 class="sec-title">遊技機データの収集・管理フロー</h2>
+    <p class="sec-body">全国約900店舗・43万台の個別台データ（基板ごと）を毎時間取得・集計し、クラウド上でデータ管理を行います。</p>
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-name">各店舗</div>
+        <div class="flow-desc">全国900店舗から基板ごとの単台データを毎時間送信</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-name">P-BRAIN</div>
+        <div class="flow-desc">クラウド上でリアルタイムにデータを集計・管理</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-name">AWS</div>
+        <div class="flow-desc">Amazon Web Servicesによる安定・安全なクラウド基盤</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 価値 -->
+  <section>
+    <div class="sec-eyebrow">提供価値</div>
+    <h2 class="sec-title">ホール様・メーカー様それぞれへの価値</h2>
+    <p class="sec-body">機種データという共通の視点から市場の変化を察知し、要因を深堀するツールです。</p>
+    <div class="value-grid">
+      <div class="value-card">
+        <span class="value-badge badge-hall">ホール様</span>
+        <div class="value-title">店舗運営の改善・収益最大化</div>
+        <div class="value-desc">店舗運営目線で必要なデータを提供。日々の運営改善・収益最大化に直結します。</div>
+      </div>
+      <div class="value-card featured">
+        <span class="value-badge badge-maker">メーカー様</span>
+        <div class="value-title">機種開発・市場分析・導入提案</div>
+        <div class="value-desc">「機種開発」「実績の振り返り」「導入提案」に活用できるデータを提供。</div>
+        <div class="value-list">
+          <div class="value-item">メーカー様が入手し難いデータをオンリーワンで提供</div>
+          <div class="value-item">メーカー様向けカスタマイズ対応</div>
+          <div class="value-item">PBデータで業界の時流を掌握・未来予測</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 機能特徴 -->
+  <section>
+    <div class="sec-eyebrow">弊社のみ・業界最速</div>
+    <h2 class="sec-title">P-BRAIN 全国データの特徴</h2>
+    <p class="sec-body">約900店舗・約43万台のデータを保有。以下の機能は弊社のみまたは業界最速で提供しています。</p>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <span class="feat-badge badge-only">弊社のみ</span>
+        <div class="feat-name">単台データ毎時クラウド集計</div>
+        <div class="feat-desc">基板ごとの単台データを毎時間クラウドで集計（特許6544760）。弊社のみの技術です。</div>
+      </div>
+      <div class="feat-card">
+        <span class="feat-badge badge-fast">業界最速・弊社のみ</span>
+        <div class="feat-name">新台オープン初日 速報公開</div>
+        <div class="feat-desc">新台オープン初日12時〜毎時、機種データ速報を公開。業界最速・弊社のみ。</div>
+      </div>
+      <div class="feat-card">
+        <span class="feat-badge badge-only">弊社のみ</span>
+        <div class="feat-name">メーカー別シェアリアルタイム把握</div>
+        <div class="feat-desc">台数・売上・粗利のメーカー別シェアをリアルタイムで把握可能。弊社のみ。</div>
+      </div>
+      <div class="feat-card">
+        <span class="feat-badge badge-only">弊社のみ</span>
+        <div class="feat-name">超率打込み分析</div>
+        <div class="feat-desc">単台（基板ごと）データを元に機種の特徴を分析する「超率打込み」。弊社のみ。</div>
+      </div>
+      <div class="feat-card">
+        <span class="feat-badge badge-fast">業界最速</span>
+        <div class="feat-name">S値運用状況把握</div>
+        <div class="feat-desc">パチンコS値の打込・S運用状況を把握。導入2日目公開で業界最速。</div>
+      </div>
+      <div class="feat-card">
+        <span class="feat-badge badge-fast">業界最速</span>
+        <div class="feat-name">時間別稼働率推移</div>
+        <div class="feat-desc">遊技機の時間別稼働率推移を毎時間公開。導入2日目公開で業界最速。</div>
+      </div>
+      <div class="feat-card" style="border-color:var(--gold); background:var(--navy-3); grid-column: span 2; padding:28px 30px;">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+          <div style="width:40px; height:40px; background:rgba(201,168,76,0.15); border:0.5px solid var(--border-2); border-radius:var(--radius); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0;">📊</div>
+          <div>
+            <div style="font-size:11px; font-weight:500; color:var(--gold); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:3px;">弊社標準搭載</div>
+            <div style="font-size:17px; font-weight:700; color:var(--text);">スマスロ コンプリート率表示</div>
+          </div>
+        </div>
+        <div style="font-size:14px; color:var(--text-2); line-height:1.85;">メーカー様が基準とする <span style="color:var(--gold-light); font-weight:500;">45日間データ</span> でのコンプリート率表示をデフォルト搭載。業界標準に合わせた指標をすぐに確認できます。</div>
+      </div>
+      <div class="feat-card" style="border-color:var(--gold); background:var(--navy-3); grid-column: span 2; padding:28px 30px;">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+          <div style="width:40px; height:40px; background:rgba(201,168,76,0.15); border:0.5px solid var(--border-2); border-radius:var(--radius); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0;">▶️</div>
+          <div>
+            <div style="font-size:11px; font-weight:500; color:var(--gold); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:3px;">弊社のみ</div>
+            <div style="font-size:17px; font-weight:700; color:var(--text);">新台導入週 YouTube再生回数表示</div>
+          </div>
+        </div>
+        <div style="font-size:14px; color:var(--text-2); line-height:1.85;">新台導入週における <span style="color:var(--gold-light); font-weight:500;">該当機種のYouTube再生回数</span> をP-BRAIN上で確認可能。ファンの注目度・話題性を定量データで把握し、機種の市場ポテンシャル評価に活用できます。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 料金 -->
+  <section>
+    <div class="sec-eyebrow">料金プラン</div>
+    <h2 class="sec-title">P-BRAIN全国データ メーカー様仕様</h2>
+    <p class="sec-body">パチンコ・スロット 開発・販売メーカー様向けのご提供価格です。アカウント数の制限はなく、社内で幅広くご活用いただけます。</p>
+    <div class="pricing-card">
+      <div class="price-row">
+        <div>
+          <div class="price-item-label">月額利用料</div>
+          <div class="price-amount">¥1,200,000<small>（税別）</small></div>
+        </div>
+        <div>
+          <div class="price-item-label">初期設定費</div>
+          <div class="price-amount">¥200,000<small>（税別）</small></div>
+        </div>
+      </div>
+      <div class="account-note">
+        ✓ アカウント数 制限なし — 社内全部門でご活用いただけます
+      </div>
+    </div>
+  </section>
+
+  <!-- お問い合わせ -->
+  <section>
+    <div class="sec-eyebrow">お問い合わせ</div>
+    <h2 class="sec-title">株式会社ピープレインへのご相談</h2>
+    <p class="sec-body">ご不明な点やカスタマイズのご要望は、お気軽にご相談ください。</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">⚡</div>
+        <div class="contact-name">業界最速・最大規模のデータ</div>
+        <div class="contact-desc">新台初日から毎時間データを公開。43万台の個別台データで業界をリードします。</div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">☁️</div>
+        <div class="contact-name">安心のクラウド基盤</div>
+        <div class="contact-desc">AWSを活用した安定・安全なクラウド環境で、いつでもどこでもアクセス可能です。</div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🎯</div>
+        <div class="contact-name">メーカー様向けカスタマイズ</div>
+        <div class="contact-desc">貴社のニーズに合わせた柔軟なカスタマイズ対応で、オンリーワンの価値を提供します。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">P-BRAIN — 株式会社ピープレイン</div>
+      <div class="footer-note">株式会社藤商事 様 ご提案資料 2026年（2026年3月末データ）</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
